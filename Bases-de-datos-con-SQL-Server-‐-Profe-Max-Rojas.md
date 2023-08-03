@@ -116,6 +116,7 @@ select * from usuarios;
 `select * from NOMBRETABLA;`
 
 Comando Go: 
+
   `if object_id('libros') is not null
 drop table libros;
 -- creamos la tabla libros
@@ -179,17 +180,19 @@ Podemos modificar algunos registros, para ello debemos establecer condiciones de
 Por ejemplo, queremos cambiar el valor correspondiente a la clave de nuestro usuario llamado
 "Federicolopez", queremos como nueva clave "Boca", necesitamos una condición "where" que afecte
 solamente a este registro:
+
 `update usuarios set clave='Boca’ where nombre='Federicolopez’;`
 
 
-### 5. -Comentarios en codigo
+### 5. Comentarios en codigo
+
 Es posible ingresar comentarios en la línea de comandos, es decir, un texto que no se ejecuta; para ello se
 emplean dos guiones (--) al comienzo de la línea:
 
 
 ### 6. Valores null (is null). 
 
-"null" significa "dato desconocido" o "valor inexistente". No es lo mismo que un valor "0", una cadena vacía o una cadena
+"Null" significa "dato desconocido" o "valor inexistente". No es lo mismo que un valor "0", una cadena vacía o una cadena
 literal "null".
 
 `create table libros(
@@ -198,6 +201,8 @@ autor varchar(20) not null,
 editorial varchar(15) null,
 precio float
 );`
+
+#Clase #4
 
 ## 1. Clave primaria
 
@@ -221,7 +226,10 @@ vacía.
 
 ## 3. Tipo de dato (texto)
 
+* VARCHAR: define una cadena de caracteres de longitud variable en la cual máximo variable.
 
+* CHAR define una cadena longitud 
+* TEXT 
 
 ## 4. Tipo de dato (numérico)
 ## 5. Tipo de dato (fecha y hora)
