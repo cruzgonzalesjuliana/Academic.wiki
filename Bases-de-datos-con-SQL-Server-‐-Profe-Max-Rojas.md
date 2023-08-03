@@ -103,15 +103,13 @@ select * from usuarios;
 
 - Se usa para guardar valores numéricos. Ejemplo: cantidades.
 
-### Float:
+### FLOAT:
 
 - Se usa para guardar valores numéricos enteros. 
 
 
 
-Clase # 3
-
-2023
+# Clase # 3
 
 ## 1. Recuperar algunos campos (select)
 
@@ -136,15 +134,102 @@ go`
 ## 2. Recuperar algunos registros (where)
 Podemos recuperar algunos registros, sólo los que cumplan con ciertas condiciones indicadas
 
+`select nombre, clave
+from usuarios
+where nombre='Marcelo’;`
 
-3. Operadores relacionales
-4. Borrar registros (delete)
-5. Actualizar registros
+## Operaciones relacionales 
 
-(update)
+### Cuatro tipos de operaciones:
 
-6. -Comentarios en codigo
-7. Valores null (is null)
+* Relacionales (o de comparación)
+* Aritméticos
+* Concatenación
+* Lógicos.
+
+### Operadores relacionales: 
+
+Los operadores relacionales son los siguientes:
+
+= igual
+<> distinto
+> mayor
+< menor
+>= mayor o igual
+<= menor o igual
+
+### 3. Borrar registros (delete)
+
+Para eliminar los registros de una tabla usamos el comando "delete":
+
+`delete from usuarios;`
+
+Si no queremos eliminar todos los registros, sino solamente algunos, debemos indicar cuál o
+cuáles, para ello utilizamos el comando "delete" junto con la clausula "where" con la cual
+establecemos la condición que deben cumplir los registros a borrar.
+
+`delete from usuarios
+where nombre='Marcelo’;`
+
+### 4. Actualizar registros (update)
+
+`update usuarios set clave='RealMadrid’;`
+
+Podemos modificar algunos registros, para ello debemos establecer condiciones de selección con "where".
+Por ejemplo, queremos cambiar el valor correspondiente a la clave de nuestro usuario llamado
+"Federicolopez", queremos como nueva clave "Boca", necesitamos una condición "where" que afecte
+solamente a este registro:
+`update usuarios set clave='Boca’ where nombre='Federicolopez’;`
+
+
+### 5. -Comentarios en codigo
+Es posible ingresar comentarios en la línea de comandos, es decir, un texto que no se ejecuta; para ello se
+emplean dos guiones (--) al comienzo de la línea:
+
+
+### 6. Valores null (is null). 
+
+"null" significa "dato desconocido" o "valor inexistente". No es lo mismo que un valor "0", una cadena vacía o una cadena
+literal "null".
+
+`create table libros(
+titulo varchar(30) not null,
+autor varchar(20) not null,
+editorial varchar(15) null,
+precio float
+);`
+
+## 1. Clave primaria
+
+Para un valor del campo clave existe solamente 
+
+`create table usuarios(
+nombre varchar(20),
+clave varchar(10),
+primary key(nombre) );`
+
+
+## 2. Truncate table 
+
+También podemos eliminar todos los registros de una tabla con esta función, vacía la tabla (elimina todos los registros) y conserva la
+estructura de la tabla.
+
+`truncate table libros;`
+
+Ojo** La diferencia con "drop table" es que esta sentencia borra la tabla, "truncate table" la
+vacía.
+
+## 3. Tipo de dato (texto)
+
+
+
+## 4. Tipo de dato (numérico)
+## 5. Tipo de dato (fecha y hora)
+## 6. Ingresar algunos campos (insert into)
+## 7. Valores por defecto (default)
+8. Columnas calculadas (operadores
+aritméticos y de concatenación)
+9. Alias
 
 Clase # 4
 Clase # 5
