@@ -1331,7 +1331,7 @@ d) Evaluemos la función calcula iva para 300000.
 calcula_iva(300000)
 ```
 
-#Clase #6
+# Clase #6
 
 ---
 title: "Sesión 6 Lectura y manejo de datos"
@@ -1600,7 +1600,7 @@ con porcentaje_mayor_17.
 ```
 
 
-#Clase # 7
+# Clase # 7
 
 
 ---
